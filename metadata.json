@@ -1,0 +1,6 @@
+{
+  "name": "Nelly Gadget Hub",
+  "description": "An elite e-commerce hub for high-end iPhones, Android devices, and premium accessories, with native Supabase synchronization, Paystack, and WhatsApp order integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
