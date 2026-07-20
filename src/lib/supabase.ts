@@ -218,7 +218,7 @@ const DEFAULT_REVIEWS = [
 
 // Initialize mock datasets
 const existingProducts = localStorage.getItem(STORAGE_KEY_PREFIX + 'products');
-if (!existingProducts || JSON.parse(existingProducts).length < DEFAULT_PRODUCTS.length) {
+if (!existingProducts) {
   localStorage.setItem(STORAGE_KEY_PREFIX + 'products', JSON.stringify(DEFAULT_PRODUCTS));
 }
 if (!localStorage.getItem(STORAGE_KEY_PREFIX + 'reviews')) {
